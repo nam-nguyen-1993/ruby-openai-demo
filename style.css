@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  height: 100vh;
+  background: #000;
+  gap: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.tile {
+  background: #fff;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.writing {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.reading {
+  background: #ff0;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.projects {
+  background: #f00;
+  color: #fff;
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.tile h1,
+.tile h2 {
+  margin-top: 0;
+}
